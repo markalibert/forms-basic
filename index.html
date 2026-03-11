@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<style>
+    form    {
+        background-color: #f7ead9;
+        padding: 10px;
+        margin: 20px;
+        }
+    fieldset{
+    margin-bottom: 15px;
+        }
+
+    input[type="submit"]{
+    width: auto;
+    padding: 10px 194px;
+        }
+        body{
+    font-family: Arial, sans-serif;
+    background-color: #67594e;
+        }
+    section{   
+    background-color: #e1d2a9;
+    padding: 20px;
+    margin: 20px;
+        }
+</style>
+<body>
+    <section>
+        <h1>Formulário do Curso Básico de Liderança Radicais Brasil</h1>
+        <article>
+            <h2>Quer desenvolver suas habilidades de liderança de forma prática e transformadora? Então essa é a sua chance!</h2>
+            <p>
+                O <strong>Curso Básico</strong> é um programa internacional dos Youngstars International<br>
+                oferecido no Brasil pelos Radicais Brasil, voltado para quem deseja liderar<br>
+                com propósito em todas as áreas da vida: <strong>estudos, família, amizades, igreja, trabalho</strong> e muito mais!<br>
+                As inscrições se encerram no dia <strong>30/06/2026 às 23:59. </strong>
+                Não serão aceitas inscrições após essa data, então não deixe para última hora!<br>
+            </p>
+            <h3>Informações importantes</h3>
+                <ul>
+                    <li><strong>Data:</strong> 07 a 13 de setembro de 2026 </li>
+                    <li><strong>Local:</strong> Radical Camp, Torre de Pedra/SP</li>
+                    <li><strong>idade:</strong> A partir de 15 ano</li>
+                    <li><strong> Pré-requisito:</strong> Leitura do livro "Vitória sobre a Escuridão", de Neil T. Anderson. </li>
+                </ul>
+        </article>
+    </section>
+    <form action="obrigado.html" method="get">
+        <fieldset style="width:400px;">
+        <legend>Informações de Contato</legend>
+
+        <p>Selecione seu gênero:</p>        
+        <input type="radio" id="masculino" name="genero" value="m" checked>
+        <label for="masculino">Masculino</label><br>        
+        <input type="radio" id="feminino" name="genero" value="f">
+        <label for="feminino">Feminino</label><br>        
+        <input type="radio" id="outro" name="genero" value="o">
+        <label for="outro">Outro</label>
+
+        <div><label for="nome"><strong><br>Nome completo:</strong><br><input type="text" id="nome" name="Nome" required/></label><br></div>
+        <div><label for="telefone"><strong>Telefone:</strong> <br><input type="tel" id="telefone" name="Telefone" required/></label><br></div>
+        <div><label for="email"><strong>Email:</strong> <br><input type="email" id="email" name="Email" required/></label><br></div>
+        <div><label for="idade"><strong>Idade:</strong> <br><input type="number" id="idade" name="Idade" min="15" required/></label><br></div>
+        <div><label for="message">Tem alguma <strong>comorbidade ou precisa de alguma atenção especial?</strong></label><br></div>
+        <div><textarea id="comorbidade" name="comorbidade" rows="5" cols="30" placeholder="Digite aqui"></textarea> 
+
+        </fieldset>
+        <fieldset style="width:400px;" >
+            <legend>Responsável (preencher apenas se menor de 18 anos)</legend>
+
+            <label>Qual o parantesco com o responsável:</label>
+            <select name="responsavel">
+                <option value="">Selecione</option>
+                <option value="pais">Pai/Mãe</option>
+                <option value="tias">Tio/Tia</option>
+                <option value="avos">Avô/Avó</option>
+                <option value="madrinha">Madrinha/Padrinho</option>
+                <option value="irmao">Irmão/irmã mais velho</option>
+                <option value="padrasto">Madrasta/Padrasto</option>
+            </select>
+            <br><br>
+            <label>Nome do responsável:
+                <input type="text" name="nome_responsavel">
+            </label><br><br>
+            <label>Telefone do responsável:
+                <input type="tel" name="telefone_responsavel">
+            </label>
+
+        </fieldset>
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
