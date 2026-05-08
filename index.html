@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulário</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<style>
+<!--<style>
     form    {
         background-color: #f7ead9;
         padding: 10px;
@@ -29,20 +30,24 @@
     margin: 20px;
         }
 </style>
+-->
 <body>
-    <section>
+    <section class="banner">
         <h1>Formulário do Curso Básico de Liderança Radicais Brasil</h1>
-        <article>
-            <h2>Quer desenvolver suas habilidades de liderança de forma prática e transformadora? Então essa é a sua chance!</h2>
-            <p>
+    </section>
+    <section class="header">       
+        <article class="artigo">
+            <h2 class="h1">Quer desenvolver suas habilidades de liderança de forma prática e transformadora? Então essa é a sua chance!</h2>
+            <p class="h2">
                 O <strong>Curso Básico</strong> é um programa internacional dos Youngstars International<br>
                 oferecido no Brasil pelos Radicais Brasil, voltado para quem deseja liderar<br>
                 com propósito em todas as áreas da vida: <strong>estudos, família, amizades, igreja, trabalho</strong> e muito mais!<br>
                 As inscrições se encerram no dia <strong>30/06/2026 às 23:59. </strong>
                 Não serão aceitas inscrições após essa data, então não deixe para última hora!<br>
             </p>
-            <h3>Informações importantes</h3>
-                <ul>
+            
+                <ul class="infos">
+                    <h3 class="h3">Informações importantes</h3>
                     <li><strong>Data:</strong> 07 a 13 de setembro de 2026 </li>
                     <li><strong>Local:</strong> Radical Camp, Torre de Pedra/SP</li>
                     <li><strong>idade:</strong> A partir de 15 ano</li>
@@ -50,9 +55,8 @@
                 </ul>
         </article>
     </section>
-    <form action="obrigado.html" method="get">
-        <fieldset style="width:400px;">
-        <legend>Informações de Contato</legend>
+    <form action="obrigado.html" method="get" class="formulario">
+        <fieldset style="width:400px;">        
 
         <p>Selecione seu gênero:</p>        
         <input type="radio" id="masculino" name="genero" value="m" checked>
@@ -70,8 +74,7 @@
         <div><textarea id="comorbidade" name="comorbidade" rows="5" cols="30" placeholder="Digite aqui"></textarea> 
 
         </fieldset>
-        <fieldset style="width:400px;" >
-            <legend>Responsável (preencher apenas se menor de 18 anos)</legend>
+        <fieldset style="width:400px;" >            
 
             <label>Qual o parantesco com o responsável:</label>
             <select name="responsavel">
@@ -92,7 +95,7 @@
             </label>
 
         </fieldset>
-        <input type="submit" value="Enviar">
+        <input type="submit" value="Enviar" class="cta">
     </form>
 </body>
 </html>
